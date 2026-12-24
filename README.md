@@ -1,6 +1,6 @@
 # Hypecut
 
-Hypecut finds the best moments of a livestream by chat speed and loudness, then cuts them into captioned vertical shorts for TikTok, YouTube and Instagram. It runs on your own Windows PC and is free for 3 stream hours a month.
+Hypecut finds the best moments of a livestream by chat speed and loudness, then cuts them into captioned vertical shorts for YouTube, Instagram and TikTok (coming soon). It runs on your own Windows PC. The first 7 days have everything in the Creator plan, then it's free for 3 stream hours a month.
 
 **[Download Hypecut for Windows](https://hypecut-shop.pages.dev/download)**. That page has the file and the install steps.
 
